@@ -1,0 +1,350 @@
+/* Custom CSS for FuryMart */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #2563EB;
+    --primary-dark: #1d4ed8;
+    --dark-color: #0F172A;
+    --light-color: #F8FAFC;
+    --border-color: #E2E8F0;
+    --muted-color: #64748B;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navbar */
+.navbar-custom {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.navbar-custom .navbar-brand span {
+    color: var(--primary-color);
+}
+
+.navbar-custom .nav-link {
+    font-weight: 500;
+    color: var(--dark-color);
+}
+
+.navbar-custom .nav-link.active,
+.navbar-custom .nav-link:hover {
+    color: var(--primary-color);
+}
+
+.nav-icon-link {
+    position: relative;
+    font-size: 1.2rem;
+    color: var(--dark-color);
+}
+
+.nav-icon-link .badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: var(--primary-color);
+    font-size: 0.65rem;
+}
+
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--primary-dark);
+    color: #fff;
+}
+
+.btn-outline-custom {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-outline-custom:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+/* Hero */
+.hero-section {
+    background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Page banner used on inner pages */
+.page-banner {
+    background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.page-banner h2 {
+    font-weight: 700;
+}
+
+/* Cards */
+.product-card,
+.feature-box,
+.category-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 12px;
+}
+
+.product-card {
+    border: 1px solid var(--border-color);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+.product-card img {
+    border-radius: 8px;
+    height: 160px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.product-category-text {
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    font-size: 0.72rem;
+}
+
+.product-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-card-price {
+    color: var(--primary-color);
+    font-size: 1.05rem;
+}
+
+.add-to-cart-btn {
+    background-color: var(--dark-color);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+.add-to-cart-btn:hover {
+    background-color: var(--primary-color);
+}
+
+.category-card {
+    border: 1px solid var(--border-color);
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.category-card.active,
+.category-card:hover {
+    border-color: var(--primary-color);
+    background-color: rgba(37, 99, 235, 0.04);
+}
+
+.category-card i {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+}
+
+/* About page */
+.stat-box {
+    text-align: center;
+}
+
+.stat-box h3 {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.stat-box p {
+    color: var(--muted-color);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Offers */
+.offer-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 0.5rem;
+}
+
+/* Cart page */
+.cart-summary-card {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.cart-summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.4rem 0;
+    font-size: 0.92rem;
+}
+
+.cart-item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cart-item-row:last-child {
+    border-bottom: none;
+}
+
+.cart-item-remove {
+    background: none;
+    border: none;
+    color: #dc3545;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.empty-cart-msg {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: var(--muted-color);
+}
+
+.empty-cart-msg i {
+    font-size: 2.5rem;
+    color: var(--border-color);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+/* Contact page */
+.contact-form-card {
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.contact-map-placeholder iframe {
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.contact-info-item i {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    margin-top: 0.2rem;
+}
+
+/* Footer */
+.footer-links {
+    background-color: var(--dark-color);
+    color: #94a3b8;
+}
+
+.footer-links h6 {
+    color: #fff;
+    font-weight: 600;
+}
+
+.footer-links a {
+    color: #94a3b8;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.footer-brand span {
+    color: var(--primary-color);
+}
+
+/* Back to top */
+.back-to-top-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 42px;
+    height: 42px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.2);
+    z-index: 40;
+}
+
+.back-to-top-btn:hover {
+    background-color: var(--primary-dark);
+    color: #fff;
+}
+
+/* Toast feedback for add to cart */
+.cart-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background-color: var(--dark-color);
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    opacity: 0;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    pointer-events: none;
+    z-index: 60;
+}
+
+.cart-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+}

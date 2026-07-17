@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FuryMart - Tech Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-custom py-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Fury<span>Mart</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="cart.html" class="nav-icon-link"><i class="bi bi-bag"></i><span class="badge rounded-pill">0</span></a>
+                    <a href="#" class="btn btn-primary-custom py-2 px-3 btn-sm">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge bg-primary-subtle text-primary mb-3 px-3 py-2 fw-semibold rounded-pill">FuryMart Original</span>
+                    <h1>Shop Smart.<br>Find Your Next Favorite Gadget.</h1>
+                    <p class="text-muted">Upgrade your digital setup with premium headphones, laptops, workstations, and high-fidelity gear vetted by tech developers.</p>
+                    <a href="categories.html" class="btn btn-primary-custom px-4 py-2.5">Shop Now</a>
+                    <a href="offers.html" class="btn btn-outline-custom px-4 py-2.5 ms-2">View Offers</a>
+                </div>
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=80" alt="Premium noise cancelling headphones on display" style="max-height: 250px;">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Shop by category -->
+    <section class="py-5" id="categories">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Shop by Category</h2>
+                <p class="text-muted">Five departments, all curated by our own team.</p>
+            </div>
+            <div class="row g-3 justify-content-center text-center">
+                <div class="col-md-2 col-6">
+                    <a href="categories.html#mobiles" class="text-decoration-none">
+                        <div class="category-card p-3"><i class="bi bi-phone d-block mb-2"></i><h6 class="mb-0">Mobiles</h6></div>
+                    </a>
+                </div>
+                <div class="col-md-2 col-6">
+                    <a href="categories.html#laptops" class="text-decoration-none">
+                        <div class="category-card p-3"><i class="bi bi-laptop d-block mb-2"></i><h6 class="mb-0">Laptops</h6></div>
+                    </a>
+                </div>
+                <div class="col-md-2 col-6">
+                    <a href="categories.html#audio" class="text-decoration-none">
+                        <div class="category-card p-3"><i class="bi bi-headphones d-block mb-2"></i><h6 class="mb-0">Audio</h6></div>
+                    </a>
+                </div>
+                <div class="col-md-2 col-6">
+                    <a href="categories.html#cameras" class="text-decoration-none">
+                        <div class="category-card p-3"><i class="bi bi-camera d-block mb-2"></i><h6 class="mb-0">Cameras</h6></div>
+                    </a>
+                </div>
+                <div class="col-md-2 col-6">
+                    <a href="categories.html#gaming" class="text-decoration-none">
+                        <div class="category-card p-3"><i class="bi bi-controller d-block mb-2"></i><h6 class="mb-0">Gaming</h6></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best sellers -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold mb-0">Best Sellers</h2>
+                <a href="categories.html" class="text-decoration-none">See all &rarr;</a>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card p-3 bg-white h-100">
+                        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=300&auto=format&fit=crop&q=80" alt="iPhone 16 Pro Max in graphite finish">
+                        <span class="product-category-text d-block small text-muted mt-2">Mobiles</span>
+                        <h5 class="fw-bold">iPhone 16 Pro Max</h5>
+                        <p class="text-muted small">Grade 5 titanium frame with the A18 Pro chip and upgraded camera controls.</p>
+                        <div class="product-card-footer mt-3">
+                            <span class="product-card-price fw-bold">$1,199.00</span>
+                            <button class="add-to-cart-btn" data-name="iPhone 16 Pro Max" data-price="1199.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card p-3 bg-white h-100">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=300&auto=format&fit=crop&q=80" alt="MacBook Air laptop in silver">
+                        <span class="product-category-text d-block small text-muted mt-2">Laptops</span>
+                        <h5 class="fw-bold">MacBook Air 13" M3</h5>
+                        <p class="text-muted small">Thin and light, with battery that comfortably lasts a full workday.</p>
+                        <div class="product-card-footer mt-3">
+                            <span class="product-card-price fw-bold">$1,099.00</span>
+                            <button class="add-to-cart-btn" data-name="MacBook Air 13&quot; M3" data-price="1099.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card p-3 bg-white h-100">
+                        <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=300&auto=format&fit=crop&q=80" alt="Sony wireless headphones in black">
+                        <span class="product-category-text d-block small text-muted mt-2">Audio</span>
+                        <h5 class="fw-bold">Sony WH-1000XM5</h5>
+                        <p class="text-muted small">Our most recommended pair for flights and open offices alike.</p>
+                        <div class="product-card-footer mt-3">
+                            <span class="product-card-price fw-bold">$398.00</span>
+                            <button class="add-to-cart-btn" data-name="Sony WH-1000XM5" data-price="398.00">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why FuryMart -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3 col-6">
+                    <div class="feature-box p-3">
+                        <i class="bi bi-truck fs-3 text-primary"></i>
+                        <h6 class="mt-2 mb-0">Free Shipping</h6>
+                        <p class="small text-muted mb-0">On orders over $50</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="feature-box p-3">
+                        <i class="bi bi-shield-check fs-3 text-primary"></i>
+                        <h6 class="mt-2 mb-0">Genuine Products</h6>
+                        <p class="small text-muted mb-0">Verified before listing</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="feature-box p-3">
+                        <i class="bi bi-arrow-counterclockwise fs-3 text-primary"></i>
+                        <h6 class="mt-2 mb-0">Easy Returns</h6>
+                        <p class="small text-muted mb-0">7-day return window</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="feature-box p-3">
+                        <i class="bi bi-headset fs-3 text-primary"></i>
+                        <h6 class="mt-2 mb-0">Support</h6>
+                        <p class="small text-muted mb-0">Reach us anytime</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-links py-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="footer-brand mb-2">Fury<span>Mart</span></h5>
+                    <p class="small mb-0">Premium multi-category tech storefront curated to supply elite gadgets, workstations, and audio equipment.</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled small mt-2">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6>Get in Touch</h6>
+                    <ul class="list-unstyled small mt-2">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="cart.html">My Cart</a></li>
+                    </ul>
+                    <p class="small mt-2 mb-0">nishithgoud@example.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4">
+            <p class="small text-center mb-0">&copy; 2026 FuryMart Inc. All rights reserved. Designed &amp; Developed by Nishith Goud.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top-btn"><i class="bi bi-arrow-up"></i></a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
